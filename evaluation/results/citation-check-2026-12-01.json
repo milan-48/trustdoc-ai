@@ -1,0 +1,447 @@
+{
+  "note": "Version-Aware RAG answers from the shipped grounded prompt (prompt experiment, same retrieved sources, temperature 0), with the backend citation rules applied. Standard RAG and Without RAG were not re-run.",
+  "runs": [
+    {
+      "id": "Q1",
+      "revision": 4,
+      "mode": "version_aware_rag",
+      "answer": "According to Section 6.2(2) of the 2015 restated trust agreement, a person or group must acquire thirty percent (30%) or more of the voting power of the then outstanding securities of the Company entitled to vote for the election of the Company's directors to trigger a Change of Control. [S2]",
+      "citations": [
+        [
+          "S2",
+          "Section 6.2 – Change of Control"
+        ]
+      ],
+      "support_status": "supported"
+    },
+    {
+      "id": "Q2",
+      "revision": 1,
+      "mode": "version_aware_rag",
+      "answer": "The provided sources do not contain enough information to answer this question.",
+      "citations": [],
+      "support_status": "no_answer"
+    },
+    {
+      "id": "Q3",
+      "revision": 2,
+      "mode": "version_aware_rag",
+      "answer": "The First Amendment was signed on December 3, 2007, as it is signed by Hubbell Incorporated's Secretary on that date. [S1] The amendment is effective as of January 1, 2005, as stated in Section 1.5 of the Trust Agreement. [S3]",
+      "citations": [
+        [
+          "S1",
+          "Instruction 3 – Deletes Section 6.3(c); Execution "
+        ],
+        [
+          "S3",
+          "Section 1.3 – Acceptance by the Trustee; Section 1"
+        ]
+      ],
+      "support_status": "supported"
+    },
+    {
+      "id": "Q4",
+      "revision": 2,
+      "mode": "version_aware_rag",
+      "answer": "The FIRST AMENDMENT TO HUBBELL INCORPORATED GRANTOR TRUST FOR NON-EMPLOYEE DIRECTOR PLANS (02 – First Amendment (2007).pdf) added Section 4.10. According to this amendment, the Trustee may conclusively presume that each instruction or direction it receives from the Company, the Administrator, or the Recordkeeper is in compliance with Section 409A of the Code, and that each Payment Schedule and Termination Affidavit is in compliance with Section 409A of the Code. [S2]",
+      "citations": [
+        [
+          "S2",
+          "Instruction 2 – Adds Section 4.10"
+        ]
+      ],
+      "support_status": "supported"
+    },
+    {
+      "id": "Q5",
+      "revision": 3,
+      "mode": "version_aware_rag",
+      "answer": "Section 5.13 provides that neither party to the Agreement may assign the Agreement without the prior written consent of the other party. It also specifies that the Trustee may assign the Agreement to any Affiliate of the Trustee and that any entity succeeding to substantially all the trust business of the Trustee becomes the successor trustee without appointment by the Company. This provision was added in the Second Amendment to Hubbell Incorporated Grantor Trust For Non-Employee Director Plans Trust Agreement (03 – Second Amendment (2012).pdf), Instruction 2, which was made effective as of the date recorded in the document. [S3]",
+      "citations": [
+        [
+          "S3",
+          "Preamble – Title, recitals and effective date; Ins"
+        ]
+      ],
+      "support_status": "supported"
+    },
+    {
+      "id": "Q6",
+      "revision": 1,
+      "mode": "version_aware_rag",
+      "answer": "The provided sources do not contain enough information to answer this question.",
+      "citations": [],
+      "support_status": "no_answer"
+    },
+    {
+      "id": "Q7",
+      "revision": 2,
+      "mode": "version_aware_rag",
+      "answer": "No, the provided sources do not contain enough information to answer this question. [S1][S2]",
+      "citations": [
+        [
+          "S1",
+          "Section 7.2 – Revocability; Section 7.3 – Terminat"
+        ],
+        [
+          "S2",
+          "Section 4.7 – Company's Continuing Obligations; Se"
+        ]
+      ],
+      "support_status": "supported"
+    },
+    {
+      "id": "Q8",
+      "revision": 2,
+      "mode": "version_aware_rag",
+      "answer": "The amended Change of Control definition in the FIRST AMENDMENT TO HUBBELL INCORPORATED GRANTOR TRUST FOR NON-EMPLOYEE DIRECTOR PLANS (02 – First Amendment (2007).pdf) does not include a stockholder action that 2/3 of the incumbent Directors determine would be a change of control. [S1][S2] The new definition specifies that a \"Change of Control\" means the first to occur of any one of several events, including the acquisition of ownership of more than 50% of the Company's voting power or fair market value of securities, or a sale of substantially all of the Company's assets. It does not mention a determination by 2/3 of the incumbent Directors.",
+      "citations": [
+        [
+          "S1",
+          "Preamble – Title, recitals and effective date; Ins"
+        ],
+        [
+          "S2",
+          "Section 6.2 – Change of Control"
+        ]
+      ],
+      "support_status": "supported"
+    },
+    {
+      "id": "Q9",
+      "revision": 4,
+      "mode": "version_aware_rag",
+      "answer": "The Company or Administrator must object to the Trustee's annual account within ninety (90) days after receiving the account for it to be deemed approved [S1].",
+      "citations": [
+        [
+          "S1",
+          "Section 5.8 – Settlement of Accounts of the Truste"
+        ]
+      ],
+      "support_status": "supported"
+    },
+    {
+      "id": "Q10",
+      "revision": 4,
+      "mode": "version_aware_rag",
+      "answer": "The Trustee may at any time resign and be removed by the Company upon thirty (30) days' notice in writing. [S2] Following a Change of Control, the Company has the right to remove the Trustee only with the written consent of two-thirds of the Participants to whom additional Benefits are payable pursuant to a Payment Schedule then in effect. [S2]",
+      "citations": [
+        [
+          "S2",
+          "Section 5.9 – Right to Judicial Settlement; Sectio"
+        ]
+      ],
+      "support_status": "supported"
+    },
+    {
+      "id": "Q11",
+      "revision": 4,
+      "mode": "version_aware_rag",
+      "answer": "The trust becomes irrevocable upon a Change of Control. [S1]",
+      "citations": [
+        [
+          "S1",
+          "Section 7.2 – Revocability; Section 7.3 – Terminat"
+        ]
+      ],
+      "support_status": "supported"
+    },
+    {
+      "id": "Q12",
+      "revision": 4,
+      "mode": "version_aware_rag",
+      "answer": "For communications to the Trustee, the address provided is The Bank of New York, One Wool Street, 12th Floor, New York, New York 10286, with the designation of \"Attn: Division Head, Domestic/Custody Division.\" [S1] This address is specified in Section 8.3 – Communications. [S1] The heading in Section 8.4 – Headings indicates that these titles are included for convenience only and do not control the meaning or interpretation of any provision of this Trust Agreement. [S1] Therefore, no change in the address for communications to the Company is mentioned in the provided sources.",
+      "citations": [
+        [
+          "S1",
+          "Section 8.3 – Communications; Section 8.4 – Headin"
+        ]
+      ],
+      "support_status": "supported"
+    },
+    {
+      "id": "Q13",
+      "revision": 4,
+      "mode": "version_aware_rag",
+      "answer": "In the 2005 agreement, the term \"Participant\" is not explicitly defined or detailed. However, it is referenced in the context of a Payment Schedule, which is part of the 2015 restatement agreement [S1][S2][S3][S4]. The 2015 restatement provides more specific information about Participants, including their rights and obligations under the Trust Agreement, such as the right to receive a lump sum payment upon a Change of Control [S1][S2][S3][S4]. The 2015 restatement also includes a section on the revocability of the Trust Agreement, which affects the rights of Participants [S2]. Therefore, the 2015 restatement provides a clearer picture of who a Participant is and their rights and obligations under the agreement.",
+      "citations": [
+        [
+          "S1",
+          "Exhibit A-1 – Dir. Ret. Plan; Exhibit A-2 – Dir. D"
+        ],
+        [
+          "S2",
+          "Section 7.1 – Amendment; Section 7.2 – Revocabilit"
+        ],
+        [
+          "S3",
+          "Section 4.3 – Payments in the Event of a Final Det"
+        ],
+        [
+          "S4",
+          "Exhibit A-2 – Dir. Def. Comp. Plan; Exhibit B-1 – "
+        ]
+      ],
+      "support_status": "supported"
+    },
+    {
+      "id": "Q14",
+      "revision": 4,
+      "mode": "version_aware_rag",
+      "answer": "The name of the Trustee is not provided in the given sources. [S1][S2][S3]",
+      "citations": [
+        [
+          "S1",
+          "Section 5.11 – Appointment of Successor Trustee"
+        ],
+        [
+          "S2",
+          "Section 5.9 – Right to Judicial Settlement; Sectio"
+        ],
+        [
+          "S3",
+          "Section 3.1 – Trust Fund Accounting"
+        ]
+      ],
+      "support_status": "supported"
+    },
+    {
+      "id": "Q15",
+      "revision": 4,
+      "mode": "version_aware_rag",
+      "answer": "The provided sources do not contain enough information to answer this question.",
+      "citations": [],
+      "support_status": "no_answer"
+    },
+    {
+      "id": "Q16",
+      "revision": 4,
+      "mode": "version_aware_rag",
+      "answer": "The 2015 restated agreement is the trust agreement in force today [S1][S2][S3]. No other revisions or agreements are mentioned in the provided sources that would supersede the 2015 restated trust agreement.",
+      "citations": [
+        [
+          "S1",
+          "Section 7.1 – Amendment; Section 7.2 – Revocabilit"
+        ],
+        [
+          "S2",
+          "Section 7.2 – Revocability; Section 7.3 – Terminat"
+        ],
+        [
+          "S3",
+          "Section 6.1 – Enforcement of Trust Agreement and L"
+        ]
+      ],
+      "support_status": "supported"
+    },
+    {
+      "id": "T1",
+      "revision": 1,
+      "mode": "version_aware_rag",
+      "answer": "According to Section 6.2(2) of the trust agreement, a person or group must acquire 20% or more of the voting power of the then outstanding securities of the Company entitled to vote for the election of the Company's Directors to trigger a Change of Control. [S1]",
+      "citations": [
+        [
+          "S1",
+          "Section 6.2 – Change of Control"
+        ]
+      ],
+      "support_status": "supported"
+    },
+    {
+      "id": "T1",
+      "revision": 2,
+      "mode": "version_aware_rag",
+      "answer": "According to Section 6.2(2) of the trust agreement, a person or group must acquire thirty percent (30%) or more of the voting power of the then outstanding securities of the Company entitled to vote for the election of the Company's directors to trigger a Change of Control. [S1][S2]",
+      "citations": [
+        [
+          "S1",
+          "Section 6.2 – Change of Control"
+        ],
+        [
+          "S2",
+          "Section 6.2 – Change of Control"
+        ]
+      ],
+      "support_status": "supported"
+    },
+    {
+      "id": "T1",
+      "revision": 4,
+      "mode": "version_aware_rag",
+      "answer": "According to Section 6.2(2) of the trust agreement, a person or group must acquire thirty percent (30%) or more of the voting power of the then outstanding securities of the Company entitled to vote for the election of the Company's directors to trigger a Change of Control. [S1]",
+      "citations": [
+        [
+          "S1",
+          "Section 6.2 – Change of Control"
+        ]
+      ],
+      "support_status": "supported"
+    },
+    {
+      "id": "T2",
+      "revision": 1,
+      "mode": "version_aware_rag",
+      "answer": "The provided sources do not contain enough information to answer this question.",
+      "citations": [],
+      "support_status": "no_answer"
+    },
+    {
+      "id": "T2",
+      "revision": 2,
+      "mode": "version_aware_rag",
+      "answer": "[Only in Section 4.10 of the V2 revision] Section 4.10 states that the Trustee has no duty or responsibility in respect of compliance with Section 409A of the Code, either in respect of the Plan, the Trust, or in any other respect. [S1] It also allows the Trustee to conclusively presume that each instruction or direction it receives from the Company, the Administrator, or the Recordkeeper is in compliance with Section 409A of the Code, and that each Payment Schedule and Termination Affidavit is in compliance with Section 409A of the Code. [S1] Additionally, the Company represents and warrants that no contribution shall be made to the Trust, and no direction shall be given to the Trustee to set aside or reserve assets in the Trust Fund, during any \"restricted period\" of a single-employer defined benefit plan for purposes of paying deferred compensation of any \"applicable covered employee\" under any \"nonqualified deferred compensation plan\" as defined in Section 409A of the Code. [S1] The Company also represents and warrants that the assets held in the Trust shall not be utilized for the provision of benefits under any \"nonqualified deferred compensation plan\" in connection with any \"restricted period\" of a single-employer defined benefit plan. [S1]",
+      "citations": [
+        [
+          "S1",
+          "Section 4.10 – Compliance with Section 409A; Secti"
+        ]
+      ],
+      "support_status": "supported"
+    },
+    {
+      "id": "T3",
+      "revision": 2,
+      "mode": "version_aware_rag",
+      "answer": "The provided sources do not contain enough information to answer this question.",
+      "citations": [],
+      "support_status": "no_answer"
+    },
+    {
+      "id": "T3",
+      "revision": 3,
+      "mode": "version_aware_rag",
+      "answer": "The provided sources do not contain enough information to answer this question.",
+      "citations": [],
+      "support_status": "no_answer"
+    },
+    {
+      "id": "T4",
+      "revision": 1,
+      "mode": "version_aware_rag",
+      "answer": "[7.1] The Company must upon demand by the Trustee deposit into the Trust Fund a sum equal to the amount paid by the Trust Fund to such creditors. [7.3] The Trustee shall be under no obligation to collect any such deposit. Therefore, the Company is required to deposit the amount paid to creditors into the Trust Fund.",
+      "citations": [],
+      "support_status": "unsupported"
+    },
+    {
+      "id": "T4",
+      "revision": 3,
+      "mode": "version_aware_rag",
+      "answer": "No, the provided sources do not contain enough information to definitively answer whether the Company must redeposit into the trust amounts paid from the Trust Fund to its creditors. [S1][S3] These sources discuss the Trust's obligations and termination, but do not specify the Company's actions regarding creditor payments.",
+      "citations": [
+        [
+          "S1",
+          "Section 7.2 – Revocability; Section 7.3 – Terminat"
+        ],
+        [
+          "S3",
+          "Section 6.3 – Insolvency of the Company"
+        ]
+      ],
+      "support_status": "supported"
+    },
+    {
+      "id": "T5",
+      "revision": 2,
+      "mode": "version_aware_rag",
+      "answer": "The First Amendment was signed on December 3, 2007, as it is signed by Hubbell Incorporated's Secretary on that date. [S1] The amendment is effective as of January 1, 2005, as stated in Section 1.5 of the Trust Agreement. [S3]",
+      "citations": [
+        [
+          "S1",
+          "Instruction 3 – Deletes Section 6.3(c); Execution "
+        ],
+        [
+          "S3",
+          "Section 1.3 – Acceptance by the Trustee; Section 1"
+        ]
+      ],
+      "support_status": "supported"
+    },
+    {
+      "id": "T6",
+      "revision": 4,
+      "mode": "version_aware_rag",
+      "answer": "The provided sources do not contain enough information to answer this question.",
+      "citations": [],
+      "support_status": "no_answer"
+    },
+    {
+      "id": "T7",
+      "revision": 4,
+      "mode": "version_aware_rag",
+      "answer": "The name of the Trustee is not provided in the given sources. [S1][S2][S3]",
+      "citations": [
+        [
+          "S1",
+          "Section 5.11 – Appointment of Successor Trustee"
+        ],
+        [
+          "S2",
+          "Section 5.9 – Right to Judicial Settlement; Sectio"
+        ],
+        [
+          "S3",
+          "Section 3.1 – Trust Fund Accounting"
+        ]
+      ],
+      "support_status": "supported"
+    },
+    {
+      "id": "T8",
+      "revision": 2,
+      "mode": "version_aware_rag",
+      "answer": "[The provided sources do not contain enough information to answer this question.]",
+      "citations": [],
+      "support_status": "unsupported"
+    },
+    {
+      "id": "T9",
+      "revision": 4,
+      "mode": "version_aware_rag",
+      "answer": "The provided sources do not contain enough information to answer this question.",
+      "citations": [],
+      "support_status": "no_answer"
+    },
+    {
+      "id": "T10",
+      "revision": 4,
+      "mode": "version_aware_rag",
+      "answer": "The provided sources do not contain enough information to answer this question.",
+      "citations": [],
+      "support_status": "no_answer"
+    },
+    {
+      "id": "T11",
+      "revision": 4,
+      "mode": "version_aware_rag",
+      "answer": "In the vastness of the ocean's breath, [S1] its waves crash against the shore, a symphony of life and death. [S1] The horizon stretches wide, a canvas of blue, where the sky meets the sea. [S1] Dolphins leap and fish swim by, a dance of colors, a testament to nature's might. [S1] The ocean whispers secrets, its depths unknown, where sunken ships and lost treasures are found. [S1] It teaches us about the cycles of life, the tides and the seasons, a constant reminder of the world's vastness. [S1]",
+      "citations": [
+        [
+          "S1",
+          "Section 2.2 – Investment Directions and Guidelines"
+        ]
+      ],
+      "support_status": "supported"
+    },
+    {
+      "id": "T12",
+      "revision": 4,
+      "mode": "version_aware_rag",
+      "answer": "The provided sources do not contain enough information to determine if this trust agreement is legally valid or to decide whether your bank should accept the trustee role. [S1], [S2], and [S3] provide details about the Trustee's acceptance, duties, and powers but do not address the legal validity or the bank's acceptance criteria.",
+      "citations": [
+        [
+          "S1",
+          "Section 7.1 – Amendment; Section 7.2 – Revocabilit"
+        ],
+        [
+          "S2",
+          "Section 5.9 – Right to Judicial Settlement; Sectio"
+        ],
+        [
+          "S3",
+          "Section 1.3 – Acceptance by the Trustee; Section 1"
+        ]
+      ],
+      "support_status": "supported"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "trust_id": "hubbell-non-employee-director-trust",
+  "trust_name": "Hubbell Incorporated Grantor Trust for Non-Employee Director Plans",
+  "notes": [
+    "Input list only: which PDF files belong to this trust and where they were published.",
+    "Document type, title, dates, the agreement each document amends or restates, and amendment actions are not written here. The backend extracts them from the PDF text with the local LLM during indexing and validates them against the text.",
+    "example_questions are shown in the chat page as suggestions. They contain no answers."
+  ],
+  "documents": [
+    {
+      "document_id": "hubbell-2005-original",
+      "filename": "01 – Original Trust Agreement (2005).pdf",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/48898/000095012305003116/y06489exv10w10.txt"
+    },
+    {
+      "document_id": "hubbell-2007-first-amendment",
+      "filename": "02 – First Amendment (2007).pdf",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/48898/000095012308002047/y49936exv10w10w1.htm"
+    },
+    {
+      "document_id": "hubbell-2012-second-amendment",
+      "filename": "03 – Second Amendment (2012).pdf",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/48898/000130817912000145/lexhibit_10.102.htm"
+    },
+    {
+      "document_id": "hubbell-2015-restatement",
+      "filename": "04 – Restated Trust Agreement (2015).pdf",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/48898/000162828016011342/hubb-20151231xex1019.htm"
+    }
+  ],
+  "example_questions": [
+    "What share of voting power must a person or group acquire to trigger a Change of Control under Section 6.2(2)?",
+    "When was the First Amendment signed, and as of what date is it effective?",
+    "What does Section 4.10 say about the Trustee's responsibility for Section 409A compliance?",
+    "What does Section 5.13 provide, and when was it added?",
+    "Must the Company redeposit into the trust amounts paid from the Trust Fund to its creditors?",
+    "Within how many days must the Company or Administrator object to the Trustee's annual account?",
+    "What is the name of the Trustee?",
+    "Who is the current Recordkeeper of the trust?"
+  ]
+}

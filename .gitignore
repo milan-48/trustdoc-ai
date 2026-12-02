@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environment files (keep the .env.example templates)
+.env
+.env.*
+!.env.example
+
+# Local vector database files
+chroma/
+chroma_db/
+*.faiss
+*.sqlite3
+vector_store/
+vectorstore/
+
+# Downloaded model weights
+models/
+*.gguf
+*.safetensors
+*.bin
+
+# Generated build files
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+npm-debug.log*
+
+# macOS system files
+.DS_Store
+
+# Generated ingestion output (cleaned text, chunk exports, vector store)
+backend/data/

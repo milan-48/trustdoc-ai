@@ -1,0 +1,606 @@
+{
+  "started_at": "2026-12-01T20:24:02",
+  "runs": [
+    {
+      "group": "evaluation_questions",
+      "id": "Q1",
+      "question": "Under the 2015 restated trust agreement, what share of voting power must a person or group acquire to trigger a Change of Control under Section 6.2(2)?",
+      "revision": 4,
+      "mode": "version_aware_rag",
+      "answer": "According to Section 6.2(2) of the 2015 restated trust agreement, a person or group must acquire thirty percent (30%) or more of the voting power of the then outstanding securities of the Company entitled to vote for the election of the Company's directors to trigger a Change of Control. [S2]",
+      "selected_revision": "V4 – Restated agreement (2015) · Latest available revision",
+      "citations": [
+        {
+          "source_id": "S2",
+          "chunk_id": "v4:040",
+          "section_label": "Section 6.2 – Change of Control",
+          "documents": [
+            "04 – Restated Trust Agreement (2015).pdf"
+          ]
+        }
+      ],
+      "invalid_citations": [],
+      "support_status": "supported",
+      "retrieved_chunks": [
+        {
+          "rank": 1,
+          "chunk_id": "v4:046",
+          "section_label": "Section 7.1 – Amendment; Section 7.2 – Revocability",
+          "cosine_similarity": 0.729,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "v4:040",
+          "section_label": "Section 6.2 – Change of Control",
+          "cosine_similarity": 0.721,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "v4:041",
+          "section_label": "Section 6.2 – Change of Control",
+          "cosine_similarity": 0.719,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 4,
+          "chunk_id": "v4:039",
+          "section_label": "Section 6.1 – Enforcement of Trust Agreement and Legal Proceedings; Section 6.2 – Change of Control",
+          "cosine_similarity": 0.712,
+          "included_in_prompt": true
+        }
+      ],
+      "version_warnings": [],
+      "prompt_tokens": 2100,
+      "output_tokens": 71,
+      "retrieval_time_ms": 300,
+      "generation_time_ms": 3685,
+      "total_response_time_ms": 3986
+    },
+    {
+      "group": "evaluation_questions",
+      "id": "Q2",
+      "question": "What voting-power threshold did Section 6.2(2) use in the original 2005 Trust Agreement as executed?",
+      "revision": 1,
+      "mode": "version_aware_rag",
+      "answer": "The provided sources do not contain enough information to answer this question.",
+      "selected_revision": "V1 – Original agreement (2005)",
+      "citations": [],
+      "invalid_citations": [],
+      "support_status": "no_answer",
+      "retrieved_chunks": [
+        {
+          "rank": 1,
+          "chunk_id": "v1:044",
+          "section_label": "Section 7.1 – Amendment; Section 7.2 – Revocability",
+          "cosine_similarity": 0.675,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "v1:038",
+          "section_label": "Section 6.1 – Enforcement of Trust Agreement and Legal Proceedings; Section 6.2 – Change of Control",
+          "cosine_similarity": 0.658,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "v1:049",
+          "section_label": "Section 8.6 – Governing Law; Jurisdiction; Certain Waivers; Section 8.7 – Adverse Tax Consequences; Section 8.8 – Counterparts; Execution – Signatures and acknowledgments",
+          "cosine_similarity": 0.657,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 4,
+          "chunk_id": "v1:008",
+          "section_label": "Section 1.3 – Acceptance by the Trustee; Section 1.4 – Incumbency Certificates; Section 1.5 – Effective Date; Section 2.1 – Powers and Duties of the Trustee",
+          "cosine_similarity": 0.654,
+          "included_in_prompt": false
+        }
+      ],
+      "version_warnings": [],
+      "prompt_tokens": 1858,
+      "output_tokens": 18,
+      "retrieval_time_ms": 313,
+      "generation_time_ms": 2488,
+      "total_response_time_ms": 2802
+    },
+    {
+      "group": "evaluation_questions",
+      "id": "Q3",
+      "question": "When was the First Amendment signed, and as of what date is it effective?",
+      "revision": 2,
+      "mode": "version_aware_rag",
+      "answer": "The First Amendment was signed on December 3, 2007, as it is signed by Hubbell Incorporated's Secretary on that date. [S1] The amendment is effective as of January 1, 2005, as stated in Section 1.5 of the Trust Agreement. [S3]",
+      "selected_revision": "V2 – Original agreement (2005) + amendment (2007)",
+      "citations": [
+        {
+          "source_id": "S1",
+          "chunk_id": "v2:070",
+          "section_label": "Instruction 3 – Deletes Section 6.3(c); Execution – Signatures and acceptance",
+          "documents": [
+            "02 – First Amendment (2007).pdf"
+          ]
+        },
+        {
+          "source_id": "S3",
+          "chunk_id": "v2:008",
+          "section_label": "Section 1.3 – Acceptance by the Trustee; Section 1.4 – Incumbency Certificates; Section 1.5 – Effective Date; Section 2.1 – Powers and Duties of the Trustee",
+          "documents": [
+            "01 – Original Trust Agreement (2005).pdf"
+          ]
+        }
+      ],
+      "invalid_citations": [],
+      "support_status": "supported",
+      "retrieved_chunks": [
+        {
+          "rank": 1,
+          "chunk_id": "v2:070",
+          "section_label": "Instruction 3 – Deletes Section 6.3(c); Execution – Signatures and acceptance",
+          "cosine_similarity": 0.6,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "v2:066",
+          "section_label": "Preamble – Title, recitals and effective date; Instruction 1 – Modifies Section 6.2",
+          "cosine_similarity": 0.597,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "v2:008",
+          "section_label": "Section 1.3 – Acceptance by the Trustee; Section 1.4 – Incumbency Certificates; Section 1.5 – Effective Date; Section 2.1 – Powers and Duties of the Trustee",
+          "cosine_similarity": 0.582,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 4,
+          "chunk_id": "v2:055",
+          "section_label": "Exhibit A-1 – Dir. Ret. Plan; Exhibit A-2 – Dir. Def. Comp. Plan",
+          "cosine_similarity": 0.581,
+          "included_in_prompt": true
+        }
+      ],
+      "version_warnings": [],
+      "prompt_tokens": 2169,
+      "output_tokens": 68,
+      "retrieval_time_ms": 313,
+      "generation_time_ms": 3667,
+      "total_response_time_ms": 3981
+    },
+    {
+      "group": "evaluation_questions",
+      "id": "Q4",
+      "question": "Which document added Section 4.10, and what does it say about the Trustee's responsibility for Section 409A?",
+      "revision": 2,
+      "mode": "version_aware_rag",
+      "answer": "The FIRST AMENDMENT TO HUBBELL INCORPORATED GRANTOR TRUST FOR NON-EMPLOYEE DIRECTOR PLANS (02 – First Amendment (2007).pdf) added Section 4.10. According to this amendment, the Trustee may conclusively presume that each instruction or direction it receives from the Company, the Administrator, or the Recordkeeper is in compliance with Section 409A of the Code, and that each Payment Schedule and Termination Affidavit is in compliance with Section 409A of the Code. [S2]",
+      "selected_revision": "V2 – Original agreement (2005) + amendment (2007)",
+      "citations": [
+        {
+          "source_id": "S2",
+          "chunk_id": "v2:069",
+          "section_label": "Instruction 2 – Adds Section 4.10",
+          "documents": [
+            "02 – First Amendment (2007).pdf"
+          ]
+        }
+      ],
+      "invalid_citations": [],
+      "support_status": "supported",
+      "retrieved_chunks": [
+        {
+          "rank": 1,
+          "chunk_id": "v2:026",
+          "section_label": "Section 4.10 – Compliance with Section 409A; Section 5.1 – Notices to the Trustee",
+          "cosine_similarity": 0.77,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "v2:069",
+          "section_label": "Instruction 2 – Adds Section 4.10",
+          "cosine_similarity": 0.753,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "v2:029",
+          "section_label": "Section 5.4 – Limitation of Liability; Section 5.5 – Protection of the Trustee",
+          "cosine_similarity": 0.714,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 4,
+          "chunk_id": "v2:030",
+          "section_label": "Section 5.5 – Protection of the Trustee",
+          "cosine_similarity": 0.707,
+          "included_in_prompt": false
+        }
+      ],
+      "version_warnings": [],
+      "prompt_tokens": 1798,
+      "output_tokens": 124,
+      "retrieval_time_ms": 298,
+      "generation_time_ms": 4375,
+      "total_response_time_ms": 4673
+    },
+    {
+      "group": "evaluation_questions",
+      "id": "Q5",
+      "question": "What does Section 5.13 provide, and when was it added?",
+      "revision": 3,
+      "mode": "version_aware_rag",
+      "answer": "Section 5.13 provides that neither party to the Agreement may assign the Agreement without the prior written consent of the other party. It also specifies that the Trustee may assign the Agreement to any Affiliate of the Trustee and that any entity succeeding to substantially all the trust business of the Trustee becomes the successor trustee without appointment by the Company. This provision was added in the Second Amendment to Hubbell Incorporated Grantor Trust For Non-Employee Director Plans Trust Agreement (03 – Second Amendment (2012).pdf), Instruction 2, which was made effective as of January 1, 2005, as part of the V3 revision of the original agreement (2005) + amendments (2007, 2012). [S3]",
+      "selected_revision": "V3 – Original agreement (2005) + amendments (2007, 2012)",
+      "citations": [
+        {
+          "source_id": "S3",
+          "chunk_id": "v3:072",
+          "section_label": "Preamble – Title, recitals and effective date; Instruction 1 – Changes no section; Instruction 2 – Adds Section 5.13",
+          "documents": [
+            "03 – Second Amendment (2012).pdf"
+          ]
+        }
+      ],
+      "invalid_citations": [],
+      "support_status": "supported",
+      "retrieved_chunks": [
+        {
+          "rank": 1,
+          "chunk_id": "v3:067",
+          "section_label": "Preamble – Title, recitals and effective date; Instruction 1 – Modifies Section 6.2",
+          "cosine_similarity": 0.614,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "v3:056",
+          "section_label": "Exhibit A-1 – Dir. Ret. Plan; Exhibit A-2 – Dir. Def. Comp. Plan",
+          "cosine_similarity": 0.607,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "v3:072",
+          "section_label": "Preamble – Title, recitals and effective date; Instruction 1 – Changes no section; Instruction 2 – Adds Section 5.13",
+          "cosine_similarity": 0.606,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 4,
+          "chunk_id": "v3:041",
+          "section_label": "Section 6.2 – Change of Control",
+          "cosine_similarity": 0.604,
+          "included_in_prompt": true
+        }
+      ],
+      "version_warnings": [],
+      "prompt_tokens": 2227,
+      "output_tokens": 163,
+      "retrieval_time_ms": 301,
+      "generation_time_ms": 5528,
+      "total_response_time_ms": 5830
+    },
+    {
+      "group": "evaluation_questions",
+      "id": "Q6",
+      "question": "Does the original 2005 Trust Agreement contain a Section 5.13?",
+      "revision": 1,
+      "mode": "version_aware_rag",
+      "answer": "The provided sources do not contain enough information to answer this question.",
+      "selected_revision": "V1 – Original agreement (2005)",
+      "citations": [],
+      "invalid_citations": [],
+      "support_status": "no_answer",
+      "retrieved_chunks": [
+        {
+          "rank": 1,
+          "chunk_id": "v1:044",
+          "section_label": "Section 7.1 – Amendment; Section 7.2 – Revocability",
+          "cosine_similarity": 0.689,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "v1:029",
+          "section_label": "Section 5.5 – Protection of the Trustee",
+          "cosine_similarity": 0.685,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "v1:025",
+          "section_label": "Section 4.7 – Company's Continuing Obligations; Section 4.8 – Excess Amounts; Section 4.9 – Company's Intent; Section 5.1 – Notices to the Trustee",
+          "cosine_similarity": 0.685,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 4,
+          "chunk_id": "v1:038",
+          "section_label": "Section 6.1 – Enforcement of Trust Agreement and Legal Proceedings; Section 6.2 – Change of Control",
+          "cosine_similarity": 0.681,
+          "included_in_prompt": false
+        }
+      ],
+      "version_warnings": [],
+      "prompt_tokens": 1817,
+      "output_tokens": 24,
+      "retrieval_time_ms": 306,
+      "generation_time_ms": 2615,
+      "total_response_time_ms": 2922
+    },
+    {
+      "group": "evaluation_questions",
+      "id": "Q7",
+      "question": "Must the Company redeposit into the trust amounts paid from the Trust Fund to its creditors?",
+      "revision": 2,
+      "mode": "version_aware_rag",
+      "answer": "No, the provided sources do not contain enough information to answer this question. [S1][S2]",
+      "selected_revision": "V2 – Original agreement (2005) + amendment (2007)",
+      "citations": [
+        {
+          "source_id": "S1",
+          "chunk_id": "v2:047",
+          "section_label": "Section 7.2 – Revocability; Section 7.3 – Termination",
+          "documents": [
+            "01 – Original Trust Agreement (2005).pdf"
+          ]
+        },
+        {
+          "source_id": "S2",
+          "chunk_id": "v2:025",
+          "section_label": "Section 4.7 – Company's Continuing Obligations; Section 4.8 – Excess Amounts; Section 4.9 – Company's Intent; Section 4.10 – Compliance with Section 409A",
+          "documents": [
+            "01 – Original Trust Agreement (2005).pdf",
+            "02 – First Amendment (2007).pdf"
+          ]
+        }
+      ],
+      "invalid_citations": [],
+      "support_status": "supported",
+      "retrieved_chunks": [
+        {
+          "rank": 1,
+          "chunk_id": "v2:047",
+          "section_label": "Section 7.2 – Revocability; Section 7.3 – Termination",
+          "cosine_similarity": 0.757,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "v2:025",
+          "section_label": "Section 4.7 – Company's Continuing Obligations; Section 4.8 – Excess Amounts; Section 4.9 – Company's Intent; Section 4.10 – Compliance with Section 409A",
+          "cosine_similarity": 0.755,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "v2:043",
+          "section_label": "Section 6.3 – Insolvency of the Company",
+          "cosine_similarity": 0.743,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 4,
+          "chunk_id": "v2:045",
+          "section_label": "Section 6.3 – Insolvency of the Company; Section 7.1 – Amendment",
+          "cosine_similarity": 0.741,
+          "included_in_prompt": false
+        }
+      ],
+      "version_warnings": [],
+      "prompt_tokens": 1902,
+      "output_tokens": 23,
+      "retrieval_time_ms": 312,
+      "generation_time_ms": 2639,
+      "total_response_time_ms": 2952
+    },
+    {
+      "group": "evaluation_questions",
+      "id": "Q8",
+      "question": "Does the amended Change of Control definition still include a stockholder action that 2/3 of the incumbent Directors determine would be a change of control?",
+      "revision": 2,
+      "mode": "version_aware_rag",
+      "answer": "The amended Change of Control definition in the FIRST AMENDMENT TO HUBBELL INCORPORATED GRANTOR TRUST FOR NON-EMPLOYEE DIRECTOR PLANS (02 – First Amendment (2007).pdf) does not include a stockholder action that 2/3 of the incumbent Directors determine would be a change of control. [S1][S2] The new definition specifies that a \"Change of Control\" means the first to occur of any one of several events, including the acquisition of ownership of more than 50% of the Company's voting power or fair market value of securities, or a sale of substantially all of the Company's assets. It does not mention a determination by 2/3 of the incumbent Directors.",
+      "selected_revision": "V2 – Original agreement (2005) + amendment (2007)",
+      "citations": [
+        {
+          "source_id": "S1",
+          "chunk_id": "v2:066",
+          "section_label": "Preamble – Title, recitals and effective date; Instruction 1 – Modifies Section 6.2",
+          "documents": [
+            "02 – First Amendment (2007).pdf"
+          ]
+        },
+        {
+          "source_id": "S2",
+          "chunk_id": "v2:041",
+          "section_label": "Section 6.2 – Change of Control",
+          "documents": [
+            "01 – Original Trust Agreement (2005).pdf",
+            "02 – First Amendment (2007).pdf"
+          ]
+        }
+      ],
+      "invalid_citations": [],
+      "support_status": "supported",
+      "retrieved_chunks": [
+        {
+          "rank": 1,
+          "chunk_id": "v2:066",
+          "section_label": "Preamble – Title, recitals and effective date; Instruction 1 – Modifies Section 6.2",
+          "cosine_similarity": 0.745,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "v2:041",
+          "section_label": "Section 6.2 – Change of Control",
+          "cosine_similarity": 0.735,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "v2:040",
+          "section_label": "Section 6.2 – Change of Control",
+          "cosine_similarity": 0.723,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 4,
+          "chunk_id": "v2:042",
+          "section_label": "Section 6.2 – Change of Control; Section 6.3 – Insolvency of the Company",
+          "cosine_similarity": 0.723,
+          "included_in_prompt": true
+        }
+      ],
+      "version_warnings": [],
+      "prompt_tokens": 2072,
+      "output_tokens": 157,
+      "retrieval_time_ms": 328,
+      "generation_time_ms": 5270,
+      "total_response_time_ms": 5599
+    },
+    {
+      "group": "evaluation_questions",
+      "id": "Q9",
+      "question": "Within how many days must the Company or Administrator object to the Trustee's annual account before it is deemed approved?",
+      "revision": 4,
+      "mode": "version_aware_rag",
+      "answer": "The Company or Administrator must object to the Trustee's annual account within ninety (90) days after receiving the account for it to be deemed approved [S1].",
+      "selected_revision": "V4 – Restated agreement (2015) · Latest available revision",
+      "citations": [
+        {
+          "source_id": "S1",
+          "chunk_id": "v4:033",
+          "section_label": "Section 5.8 – Settlement of Accounts of the Trustee",
+          "documents": [
+            "04 – Restated Trust Agreement (2015).pdf"
+          ]
+        }
+      ],
+      "invalid_citations": [],
+      "support_status": "supported",
+      "retrieved_chunks": [
+        {
+          "rank": 1,
+          "chunk_id": "v4:033",
+          "section_label": "Section 5.8 – Settlement of Accounts of the Trustee",
+          "cosine_similarity": 0.791,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "v4:020",
+          "section_label": "Section 4.3 – Payments in the Event of a Final Determination",
+          "cosine_similarity": 0.719,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "v4:035",
+          "section_label": "Section 5.9 – Right to Judicial Settlement; Section 5.10 – Resignation or Removal of the Trustee; Section 5.11 – Appointment of Successor Trustee",
+          "cosine_similarity": 0.712,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 4,
+          "chunk_id": "v4:008",
+          "section_label": "Section 1.3 – Acceptance by the Trustee; Section 1.4 – Incumbency Certificates; Section 1.5 – Effective Date; Section 2.1 – Powers and Duties of the Trustee",
+          "cosine_similarity": 0.707,
+          "included_in_prompt": true
+        }
+      ],
+      "version_warnings": [],
+      "prompt_tokens": 2120,
+      "output_tokens": 35,
+      "retrieval_time_ms": 303,
+      "generation_time_ms": 3048,
+      "total_response_time_ms": 3351
+    },
+    {
+      "group": "evaluation_questions",
+      "id": "Q10",
+      "question": "How much notice is required to remove the Trustee, and what extra condition applies after a Change of Control?",
+      "revision": 4,
+      "mode": "version_aware_rag",
+      "answer": "The Trustee may at any time resign and be removed by the Company upon thirty (30) days' notice in writing. [S2] Following a Change of Control, the Company has the right to remove the Trustee only with the written consent of two-thirds of the Participants to whom additional Benefits are payable pursuant to a Payment Schedule then in effect. [S2]",
+      "selected_revision": "V4 – Restated agreement (2015) · Latest available revision",
+      "citations": [
+        {
+          "source_id": "S2",
+          "chunk_id": "v4:035",
+          "section_label": "Section 5.9 – Right to Judicial Settlement; Section 5.10 – Resignation or Removal of the Trustee; Section 5.11 – Appointment of Successor Trustee",
+          "documents": [
+            "04 – Restated Trust Agreement (2015).pdf"
+          ]
+        }
+      ],
+      "invalid_citations": [],
+      "support_status": "supported",
+      "retrieved_chunks": [
+        {
+          "rank": 1,
+          "chunk_id": "v4:017",
+          "section_label": "Section 4.2 – Payments On and After Change of Control",
+          "cosine_similarity": 0.727,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "v4:035",
+          "section_label": "Section 5.9 – Right to Judicial Settlement; Section 5.10 – Resignation or Removal of the Trustee; Section 5.11 – Appointment of Successor Trustee",
+          "cosine_similarity": 0.724,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "v4:039",
+          "section_label": "Section 6.1 – Enforcement of Trust Agreement and Legal Proceedings; Section 6.2 – Change of Control",
+          "cosine_similarity": 0.706,
+          "included_in_prompt": true
+        },
+        {
+          "rank": 4,
+          "chunk_id": "v4:045",
+          "section_label": "Section 6.3 – Insolvency of the Company; Section 7.1 – Amendment",
+          "cosine_similarity": 0.695,
+          "included_in_prompt": false
+        }
+      ],
+      "version_warnings": [],
+      "prompt_tokens": 1776,
+      "output_tokens": 77,
+      "retrieval_time_ms": 313,
+      "generation_time_ms": 3443,
+      "total_response_time_ms": 3756
+    }
+  ],
+  "revisions": [
+    {
+      "revision": 1,
+      "label": "V1 – Original agreement (2005)",
+      "latest": false
+    },
+    {
+      "revision": 2,
+      "label": "V2 – Original agreement (2005) + amendment (2007)",
+      "latest": false
+    },
+    {
+      "revision": 3,
+      "label": "V3 – Original agreement (2005) + amendments (2007, 2012)",
+      "latest": false
+    },
+    {
+      "revision": 4,
+      "label": "V4 – Restated agreement (2015) · Latest available revision",
+      "latest": true
+    }
+  ],
+  "finished_at": "2026-12-01T20:24:41"
+}
